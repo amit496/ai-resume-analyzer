@@ -1,5 +1,5 @@
 """
-URL configuration for ai-resume-analyzer project.
+URL configuration for crm_system project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/6.0/topics/http/urls/
