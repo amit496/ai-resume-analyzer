@@ -133,12 +133,48 @@ note
 Relationships
 User
  |
- ├── Leads (created_by)
- ├── Leads (assigned_to)
- ├── Tasks
- └── Activities
+ ├── Lead (created_by)
+ ├── Lead (assigned_to)
+ ├── Task (assigned_to)
+ └── Activity (created_by)
 
 Lead
  |
- ├── Tasks
- └── Activities
+ ├── Task
+ └── Activity
+
+
+
+
+
+
+
+
+
+Django Models ki Planning
+User
+├── has many Leads (created_by)
+├── has many Leads (assigned_to)
+├── has many Tasks
+└── has many Activities
+
+
+
+Lead
+├── belongs to User (created_by)
+├── belongs to User (assigned_to)
+├── has many Tasks
+└── has many Activities
+
+
+
+Task
+├── belongs to Lead
+└── belongs to User
+
+
+
+
+Activity
+├── belongs to Lead
+└── belongs to User
